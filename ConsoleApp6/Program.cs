@@ -9,6 +9,6 @@ public class Program
         KelvinAdapter kelvinAdapter = new KelvinAdapter(sensorKelvin);
 
         ISensorTemperatura sensor1 = kelvinAdapter;
-        Console.WriteLine($"Sensor 1: {sensor1.obterCelsius():F1}°CE");
+        Console.WriteLine($"Sensor 1: {sensor1.obterCelsius():F1}°C");
     }
 }
